@@ -1,0 +1,1 @@
+window.cloud={url:'https://bznbnemnftcshpqmrldw.supabase.co',key:'sb_publishable_7Q2jwDuIOpEz05K0mGTcBg_C06_x-AA'}
